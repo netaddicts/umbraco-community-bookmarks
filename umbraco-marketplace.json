@@ -9,6 +9,12 @@
     "LicenseTypes": [ "Free" ],
     "IssueTrackerUrl": "https://github.com/netaddicts/umbraco-community-bookmarks/issues",
     "PackageType": "Package",
+    "Screenshots": [
+        {
+          "ImageUrl": "https://github.com/netaddicts/umbraco-community-bookmarks/blob/develop/docs/screenshots/umbraco.community.bookmarks-modal.png",
+          "Caption": "Bookmarks"
+        }
+      ],
     "Tags": [],
     "Title": "Bookmarks for Umbraco"
   }
