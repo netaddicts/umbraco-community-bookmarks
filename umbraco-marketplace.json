@@ -1,0 +1,14 @@
+{
+    "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json", 
+    "AuthorDetails": {
+      "Name": "Dirk De Grave",
+      "ImageUrl": "https://github.com/netaddicts.png"
+    },
+    "Category": "Editor Tools",
+    "Description": "",
+    "LicenseTypes": [ "Free" ],
+    "IssueTrackerUrl": "https://github.com/netaddicts/umbraco-community-bookmarks/issues",
+    "PackageType": "Package",
+    "Tags": [],
+    "Title": "Bookmarks for Umbraco"
+  }

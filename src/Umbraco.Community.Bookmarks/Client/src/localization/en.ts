@@ -1,0 +1,23 @@
+export default {
+  ucbBookmarks: {
+    headerAppLabel: 'Bookmarks',
+    modalHeadline: 'Bookmarks',
+    searchPlaceholder: 'Search bookmarks...',
+    searchButton: 'Search',
+    resetButton: 'Reset',
+    sectionContent: 'Content',
+    sectionMedia: 'Media',
+    deleteButton: 'Delete bookmark',
+    closeButton: 'Close',
+    emptyStateMessage: 'No bookmarks yet.\nUse the heart button in the editor footer to bookmark items.',
+    noResultsHeadline: (filter: string) => `No bookmarks match "${filter}".`,
+    noResultsHint: 'Try a different search term.',
+    addBookmarkLabel: 'Add bookmark',
+    removeBookmarkHeadline: 'Remove bookmark',
+    removeBookmarkMessage: (name: string) => `Are you sure you want to remove the bookmark for "${name}"?`,
+    removeBookmarkConfirm: 'Remove',
+    notificationHeadline: 'Bookmark added',
+    notificationMessage: (name: string) => `"${name}" has been added to your bookmarks.`,
+    shortcutHint: 'Ctrl+Shift+B',
+  },
+} as const;

@@ -1,0 +1,14 @@
+{
+  "id": "Umbraco.Community.Bookmarks",
+  "name": "Umbraco.Community.Bookmarks",
+  "version": "0.0.0",
+  "allowTelemetry": true,
+  "extensions": [
+    {
+      "name": "Umbraco Community Bookmarks Bundle",
+      "alias": "Umbraco.Community.Bookmarks.Bundle",
+      "type": "bundle",
+      "js": "/App_Plugins/UmbracoCommunityBookmarks/umbraco-community-bookmarks.js"
+    }
+  ]
+}
