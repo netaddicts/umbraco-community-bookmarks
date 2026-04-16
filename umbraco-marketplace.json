@@ -11,7 +11,7 @@
     "PackageType": "Package",
     "Screenshots": [
         {
-          "ImageUrl": "https://github.com/netaddicts/umbraco-community-bookmarks/blob/docs/screenshots/umbraco.community.bookmarks-modal.png",
+          "ImageUrl": "https://github.com/netaddicts/umbraco-community-bookmarks/blob/main/docs/screenshots/umbraco.community.bookmarks-modal.png",
           "Caption": "Bookmarks"
         }
       ],
