@@ -1,7 +1,7 @@
 {
   "id": "Umbraco.Community.Bookmarks",
   "name": "Umbraco.Community.Bookmarks",
-  "version": "0.0.0",
+  "version": "17.3.3",
   "allowTelemetry": true,
   "extensions": [
     {
