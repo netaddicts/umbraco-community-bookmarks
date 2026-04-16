@@ -14,15 +14,15 @@ Add the package to an existing Umbraco website (v17+) from nuget:
 
 Once installed and running the site, you'll be able to bookmark content and media using a "Add bookmark" button in the footer
 
-<img alt="Add bookmark button" src="https://github.com/netaddicts/umbraco-community-bookmarks/blob/develop/docs/screenshots/umbraco.community.bookmarks-add-bookmark-button.png">
+<img alt="Add bookmark button" src="https://github.com/netaddicts/umbraco-community-bookmarks/blob/docs/screenshots/umbraco.community.bookmarks-add-bookmark-button.png">
 
 Listing your existing bookmarks is as simple as clicking the umbraco hearts icon in the header
 
-<img alt="Bookmkark header app" src="https://github.com/netaddicts/umbraco-community-bookmarks/blob/develop/docs/screenshots/umbraco.community.bookmarks-bookmark-header-app.png">
+<img alt="Bookmkark header app" src="https://github.com/netaddicts/umbraco-community-bookmarks/blob/docs/screenshots/umbraco.community.bookmarks-bookmark-header-app.png">
 
 Once clicked, you'll get a modal with your bookmarked content, which you can sort, delete and search
 
-<img alt="Bookmarks modal" src="https://github.com/netaddicts/umbraco-community-bookmarks/blob/develop/docs/screenshots/umbraco.community.bookmarks-modal.png">
+<img alt="Bookmarks modal" src="https://github.com/netaddicts/umbraco-community-bookmarks/blob/docs/screenshots/umbraco.community.bookmarks-modal.png">
 
 ## Contributing
 
